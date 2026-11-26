@@ -1,0 +1,35 @@
+{
+  "name": "zatca-tlv-qr-ts",
+  "version": "1.0.0",
+  "description": "Zero-dependency Saudi ZATCA Phase-1 TLV Base64 QR encoder & decoder in TypeScript/ESM with UTF-8 Arabic byte accuracy (Browser, Node.js & Edge).",
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node tests/zatca.test.mjs"
+  },
+  "keywords": [
+    "zatca",
+    "fatoora",
+    "saudi-einvoicing",
+    "tlv",
+    "qr-code",
+    "typescript",
+    "nextjs",
+    "arabic-utf8",
+    "invoicing"
+  ],
+  "author": "CodeKit Studio (https://codekit-studio.pages.dev/)",
+  "license": "MIT",
+  "homepage": "https://billcraft-app.pages.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andrewzachary55/zatca-tlv-qr-ts.git"
+  }
+}
